@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.env
+.idea/
+.vscode/
+data/raw/*.csv
+data/raw/*.zip
+data/processed/
+.sparkStaging/
+*.log
